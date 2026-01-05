@@ -1,5 +1,6 @@
 import { createRoot } from "react-dom/client";
+import AdvacedForm from "./AdvacedForm";
+// import App from "./App.jsx";
+// import MultiInput from "./MultiInput";
 
-import App from "./App.jsx";
-
-createRoot(document.getElementById("root")).render(<App />);
+createRoot(document.getElementById("root")).render(<AdvacedForm/>);
